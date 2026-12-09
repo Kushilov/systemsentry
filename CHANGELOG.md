@@ -9,6 +9,7 @@
 
 **Changed**
 - Windows 11 only for now. Windows 10 has not been tested.
+- Licence checks ask Polar for API version 2026-10, so they keep working after Polar's January 2027 change.
 
 ## 2.0.0 (28 Nov 2026)
 
