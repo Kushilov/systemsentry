@@ -1,0 +1,12 @@
+System Sentry - End-User Licence Agreement (summary terms, version 2.1)
+
+1. What you get. A licence to run System Sentry on up to 3 PCs that you own or use personally.
+2. Trial. The first 14 days are free and fully unlocked. After the trial some features lock until you enter a licence key.
+3. Price. A one-time payment (currently $9). No subscription.
+4. What you may not do. Copy or redistribute the app or a licence key, remove or bypass the licence check, or sell the app as your own.
+5. No warranty. The app is provided "as is". It changes settings on your PC (startup entries, temporary files, display and sound settings) at your request. You are responsible for your own backups. The authors are not liable for loss of data or for any indirect damage.
+6. Third-party names. Logitech, MX Master, Windows and other names belong to their owners. This app is independent and not affiliated with them.
+7. Privacy. No account, no analytics. The app contacts the internet only to check your licence key with the payment provider. The optional Two laptops feature connects your own PCs to each other over your local network, encrypted.
+8. Changes. Terms may be updated for future versions; the terms that came with your version continue to apply to it.
+
+Contact: use the Issues page of this repository.
