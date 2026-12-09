@@ -1,37 +1,32 @@
-SYSTEM SENTRY FOR WINDOWS - THIRD-PARTY NOTICES
+SYSTEM SENTRY FOR WINDOWS - THIRD-PARTY NOTICES (version 2.x)
 
-System Sentry is built with free software written by other people. This file lists it, as the
-licences of that software ask us to. Nothing here changes your rights under those licences.
-
+System Sentry 2.x is a native Windows app. It includes no third-party code or libraries: it uses
+only the .NET Framework and Windows components that are already installed with Windows.
 --------------------------------------------------------------------------------------------
-pystray  (the system-tray icon)
-Licence: GNU Lesser General Public Licence 3.0 or later (LGPL-3.0-or-later)
-Source code and licence text: https://github.com/moses-palmer/pystray
-System Sentry uses pystray unmodified, as a library. The complete pystray source code is
-available at the address above, and the full licence text is at
-https://www.gnu.org/licenses/lgpl-3.0.html . If you want to use a different build of pystray
-with System Sentry, contact the publisher and we will help.
+Roomy  (ideas for the Clean up page: which folders hold safe-to-remove caches, and the safety rules)
+System Sentry's Clean up page was shaped by the open-source project Roomy. No Roomy code is
+included: we studied which places hold caches and leftovers and how to clean them safely, and
+wrote our own code. Roomy is MIT licensed, and its notice is kept here as that licence asks.
+Source and licence: https://github.com/krezio/roomy
 
---------------------------------------------------------------------------------------------
-Pillow  (drawing the screens)
-Licence: HPND (MIT-CMU style)
-Source and licence: https://github.com/python-pillow/Pillow
+MIT License
 
---------------------------------------------------------------------------------------------
-psutil  (CPU, memory, disk, network and process information)
-Licence: BSD 3-Clause
-Source and licence: https://github.com/giampaolo/psutil
+Copyright (c) 2026 krezio
 
---------------------------------------------------------------------------------------------
-Python and Tcl/Tk  (the language and the window toolkit)
-Licences: Python Software Foundation License 2.0; the Tcl/Tk licence (BSD-style)
-Source and licences: https://www.python.org/psf/license/  and  https://www.tcl.tk/software/tcltk/license.html
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
 
---------------------------------------------------------------------------------------------
-PyInstaller  (packages the program into SystemSentry.exe)
-Licence: GNU General Public Licence 2.0 with a special exception that lets programs built
-with PyInstaller be distributed under their own licence.
-Source and licence: https://github.com/pyinstaller/pyinstaller
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------------------
 Segoe UI font
