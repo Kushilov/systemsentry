@@ -9,6 +9,8 @@ Your mouse, keyboard, screens, sound, Wi-Fi, Bluetooth, apps and storage, in one
 
 [**Download the latest release**](../../releases/latest)  |  [**Buy a licence ($9)**](https://buy.polar.sh/polar_cl_ZwDDTx3mIVMecB9yPPVLnD0n4tjBzUP6Q31F00CNd72)
 
+<p align="center"><img src="docs/batteries.png" alt="System Sentry: battery levels for every device" width="320"></p>
+
 ---
 
 ## Why it exists
@@ -78,6 +80,21 @@ It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer
 - Follows Windows light and dark. A sun/moon switch changes Windows itself.
 - Opens above the tray, closes when you click away.
 - English only, one small window.
+
+## Screenshots
+
+<p align="center">
+<img src="docs/performance.png" alt="Performance" width="230">
+<img src="docs/settings.png" alt="Settings" width="230">
+<img src="docs/startup.png" alt="Startup apps" width="230">
+</p>
+<p align="center">
+<img src="docs/batteries-light.png" alt="Batteries, light theme" width="230">
+<img src="docs/application-list.png" alt="Application list" width="230">
+<img src="docs/licence.png" alt="Licence" width="230">
+</p>
+
+<sub>Screenshots show the classic 1.x screens with sample data. The 2.1 window adds the Mouse, Keyboard, Display, Sound and Connections tabs.</sub>
 
 ## Install
 
